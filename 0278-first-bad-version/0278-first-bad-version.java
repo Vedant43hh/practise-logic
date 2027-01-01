@@ -7,9 +7,9 @@ public class Solution extends VersionControl {
         while (lo < hi) {
             int mid = (lo + hi) >>> 1;
             if (isBadVersion(mid))
-                hi = mid;      // the first bad one is mid or earlier
+                hi = mid;      
             else
-                lo = mid + 1;  // it is after mid
+                lo = mid + 1; 
         }
         return lo;
     }

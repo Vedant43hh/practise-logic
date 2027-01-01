@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Vedant43hh/practise-logic/tree/master/0004-median-of-two-sorted-arrays) |
 | [0014-longest-common-prefix](https://github.com/Vedant43hh/practise-logic/tree/master/0014-longest-common-prefix) |
+| [0035-search-insert-position](https://github.com/Vedant43hh/practise-logic/tree/master/0035-search-insert-position) |
 | [0048-rotate-image](https://github.com/Vedant43hh/practise-logic/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/Vedant43hh/practise-logic/tree/master/0053-maximum-subarray) |
 | [0073-set-matrix-zeroes](https://github.com/Vedant43hh/practise-logic/tree/master/0073-set-matrix-zeroes) |
@@ -618,6 +619,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Vedant43hh/practise-logic/tree/master/0004-median-of-two-sorted-arrays) |
+| [0035-search-insert-position](https://github.com/Vedant43hh/practise-logic/tree/master/0035-search-insert-position) |
 | [0268-missing-number](https://github.com/Vedant43hh/practise-logic/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/Vedant43hh/practise-logic/tree/master/0278-first-bad-version) |
 | [0400-nth-digit](https://github.com/Vedant43hh/practise-logic/tree/master/0400-nth-digit) |
